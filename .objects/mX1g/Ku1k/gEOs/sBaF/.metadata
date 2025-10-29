@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download Monthly Report",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "sBaFUlD8JkGbPIM9MXRRdQ",
+  "Reference": "mtzlUYLKXUeqHNR5bHnRww/sBaFUlD8JkGbPIM9MXRRdQ",
+  "ParentRef": "mtzlUYLKXUeqHNR5bHnRww/gEOs79PwIUOFCeLQ5CS_6A",
+  "Created": "2024-11-27T12:05:00.9703195Z",
+  "Updated": "2024-11-27T12:05:00.9703195Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

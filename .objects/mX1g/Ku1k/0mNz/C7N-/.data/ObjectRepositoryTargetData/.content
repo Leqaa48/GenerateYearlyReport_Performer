@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="c7-1V1zFqUevUQ427yWJSw" Reference="mtzlUYLKXUeqHNR5bHnRww/C7N-NbyPbUerwgd-FHWlxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/download" CVScreenId="a67e6b4f-c9e9-4100-8368-bd689e721857" DesignTimeRectangle="344, 701, 167, 42" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl id='buttonDownload' tag='BUTTON' aaname='Download Report' /&gt;" Guid="fa905bb0-d566-4fb9-beb8-f0c526992613" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Download Monthly Report' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5d340a8dc1a77a5c06121124e42d9a36.png" xmlns="">0ujqaXIFUy0ycREOhP1IWFA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

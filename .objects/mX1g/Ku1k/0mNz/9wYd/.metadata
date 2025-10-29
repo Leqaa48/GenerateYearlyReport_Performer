@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select Item  Month",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "9wYdSJLkekyr0p7Iq227PA",
+  "Reference": "mtzlUYLKXUeqHNR5bHnRww/9wYdSJLkekyr0p7Iq227PA",
+  "ParentRef": "mtzlUYLKXUeqHNR5bHnRww/0mNzc5fPXUijEQYTo3d5Jw",
+  "Created": "2024-11-27T12:53:58.4433425Z",
+  "Updated": "2024-11-27T12:53:58.4433425Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

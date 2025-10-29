@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Upload Report",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "pXRmjW1wSECzub8wWnyH-g",
+  "Reference": "mtzlUYLKXUeqHNR5bHnRww/pXRmjW1wSECzub8wWnyH-g",
+  "ParentRef": "mtzlUYLKXUeqHNR5bHnRww/-54fRXX82UGAG19uTwq_Pg",
+  "Created": "2025-07-17T13:29:32.8664152Z",
+  "Updated": "2025-07-17T13:29:32.8664152Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

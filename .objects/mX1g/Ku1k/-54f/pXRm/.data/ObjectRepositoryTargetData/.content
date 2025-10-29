@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="otnwL1tR6kGZbnSfm5ZUHQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/upload" CVScreenId="640510af-5ae1-468a-8350-1107b6ab1f65" DesignTimeRectangle="344, 734, 145, 42" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Upload Report' /&gt;" Guid="c407649c-dd3a-4100-b0fc-12f5c8387cf6" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Upload Yearly Report' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="44048d518824f512c34a1ee6ec3d48c6.png" xmlns="">0nKSppli9iEyMMLbfjLX5QA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

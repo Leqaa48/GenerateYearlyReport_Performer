@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Upload Yearly Report",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "AsAXnUESiku7WMaE6gl88Q",
+  "Reference": "mtzlUYLKXUeqHNR5bHnRww/AsAXnUESiku7WMaE6gl88Q",
+  "ParentRef": "mtzlUYLKXUeqHNR5bHnRww/gEOs79PwIUOFCeLQ5CS_6A",
+  "Created": "2025-07-17T10:46:54.3494364Z",
+  "Updated": "2025-07-17T10:46:54.3494364Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
